@@ -21,7 +21,7 @@ Port Redirect: reads a COM (serial) port and sends the data to another app
 
 ## User's Guide
 
-See the [User's Guide](UsersGuide.md) for downloads, installation and settings.
+See the [User's Guide](Users%20Guide.md) for downloads, installation and settings.
 
 
 
